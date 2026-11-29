@@ -24,7 +24,7 @@
     Author               = 'Justin Johns'
 
     # Copyright statement for this module
-    Copyright            = '(c) 2026 Justin Johns. All rights reserved.'
+    Copyright            = '(c) 2026 Justin Johns. Licensed under the MIT License.'
 
     # Description of the functionality provided by this module
     Description          = 'PowerShell operator toolkit for GitHub: human-facing reporting and administration helpers over the gh CLI. Complements the low-level PS.GitHub substrate with org-scoped reports (issues, open branches, repo file coverage, activity) and maintenance actions.'
